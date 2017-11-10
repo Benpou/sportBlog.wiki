@@ -1,5 +1,5 @@
-Welcome to the sportBlog wiki!
+1: Make a zip file from your current folder. (Datalink) 
+  + zip -r Datalink.zip Datalink
 
-`This is test`
-www.test.com
-**My double emphasis
+2: Copy and paste the zip file into server.
++ scp     
